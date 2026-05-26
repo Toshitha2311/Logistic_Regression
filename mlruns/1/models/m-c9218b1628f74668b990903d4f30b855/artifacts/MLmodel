@@ -1,0 +1,23 @@
+artifact_path: /Users/toshitha/Desktop/Logistic/mlruns/1/models/m-c9218b1628f74668b990903d4f30b855/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.12.0
+model_id: m-c9218b1628f74668b990903d4f30b855
+model_size_bytes: 2185
+model_uuid: m-c9218b1628f74668b990903d4f30b855
+prompts: null
+run_id: 61643ddb5640478daa7dd99a97c9927d
+utc_time_created: '2026-05-26 04:04:29.791251'
